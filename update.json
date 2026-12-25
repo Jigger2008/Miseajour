@@ -1,7 +1,7 @@
 {
-  "versionCode": 23
-  "versionName": "1.5.3"
-  "apkUrl": "https://github.com/Jigger2008/Miseajour/releases/download/v1.5.3/TiviMire_V1.5.3.apk",
+  "versionCode": 24
+  "versionName": "1.5.4"
+  "apkUrl": "https://github.com/Jigger2008/Miseajour/releases/download/v1.5.4/TiviMire_V1.5.4.apk",
   "changelog": "Nouveautés de cette version 1.5.3, Correction pour le flux de Diablo",
   "mandatory": false,
   "sha256": ""
